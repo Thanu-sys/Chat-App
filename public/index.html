@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fun Friday Group</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="header-content">
+                <div class="header-profile">
+                    <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=FunFriday&radius=50&size=80&backgroundColor=ffdfbf,ffd5dc,d1d4f9,c0aede,b6e3f4" 
+                         alt="Fun Friday Group" class="group-avatar">
+                    <div class="online-indicator"></div>
+                </div>
+                <div class="header-info">
+                    <div class="group-details">
+                        <span class="group-name">Fun Friday Group</span>
+                        <span class="group-status">24 members online</span>
+                    </div>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button class="header-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="header-btn">
+                    <i class="fas fa-ellipsis-v"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="chat-messages" id="chatMessages">
+            <!-- Messages will be loaded here dynamically -->
+        </div>
+
+        <!-- Message Input -->
+        <div class="message-input-container">
+            <div class="input-wrapper">
+                <div class="input-actions">
+                    <button class="action-btn" id="emojiBtn">
+                        <i class="fas fa-smile"></i>
+                    </button>
+                    <button class="action-btn">
+                        <i class="fas fa-paperclip"></i>
+                    </button>
+                </div>
+                <input type="text" id="messageInput" placeholder="Type a message...">
+                <button id="sendButton" class="send-btn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+            <div class="anonymous-notice" id="anonymousNotice">
+                <i class="fas fa-user-secret"></i>
+                Now you're appearing as Anonymous!
+            </div>
+        </div>
+
+        <!-- Emoji Picker -->
+        <div class="emoji-picker" id="emojiPicker">
+            <div class="emoji-grid">
+                <!-- Emojis will be added here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
